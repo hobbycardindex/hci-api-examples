@@ -1,6 +1,6 @@
 # hobbycardindex
 
-Python client for the [HobbyCardIndex Data API](https://hobbycardindex.com/developers): raw and graded prices on a 16M+ card catalog across 25+ categories (baseball, basketball, football, hockey, soccer, Pokemon, Magic, Yu-Gi-Oh, One Piece and more), card ID from a photo, PSA, BGS, CGC and SGC cert lookups, real sold sales, price history and pop reports.
+Python client for the [HobbyCardIndex Data API](https://hobbycardindex.com/developers): raw and graded prices on a 20M+ card catalog across 25+ categories (baseball, basketball, football, hockey, soccer, Pokémon, Magic, Yu-Gi-Oh, One Piece and more), card ID from a photo, PSA, BGS, CGC and SGC cert lookups, real sold sales, price history and pop reports.
 
 Python 3.9 or newer. Standard library only (urllib), no dependencies.
 
@@ -29,7 +29,7 @@ Every method returns the `data` part of the API's `{"success": true, "data": ...
 
 Keys come with a Commercial plan (apps and websites that show the data to their users) or the Enterprise plan (your own business's internal use). Sign in and go to Settings, API Access, Generate API Key. The key is shown once.
 
-Commercial plans: Lite $99, Growth Lite $249, Growth $499, Platform $1,500 a month. A free setup month is available by application at [hobbycardindex.com/developers](https://hobbycardindex.com/developers).
+Commercial plans: Lite $99 a month (25,000 requests and 25,000 photo scans a month), Growth Lite $249 (125,000 of each), Growth $499 (500,000 of each) and Platform $1,500 to $5,000 a month, picked by card. Building something new? A free 14-day setup (200 requests and 200 scans a day, card on file) is available by application at [hobbycardindex.com/developers](https://hobbycardindex.com/developers).
 
 ## Credit requirement
 
