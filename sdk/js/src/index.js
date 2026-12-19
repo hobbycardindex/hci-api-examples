@@ -1,6 +1,6 @@
 // hobbycardindex: a small client for the HobbyCardIndex Data API.
 // Node 18 or newer (global fetch). No dependencies.
-// Docs: https://hobbycardindex.com/developers   Keys: same page (free setup month by application).
+// Docs: https://hobbycardindex.com/developers   Keys: same page (free 14-day setup by application).
 
 export const DEFAULT_BASE_URL = 'https://hobbycardindex.com/api/v1';
 
