@@ -40,8 +40,8 @@ dependencies = []
 [project.urls]
 Homepage = "https://hobbycardindex.com/developers"
 Documentation = "https://hobbycardindex.com/developers"
-Repository = "https://github.com/charmanroofing-pixel/hci-api-examples"
-Issues = "https://github.com/charmanroofing-pixel/hci-api-examples/issues"
+Repository = "https://github.com/hobbycardindex/hci-api-examples"
+Issues = "https://github.com/hobbycardindex/hci-api-examples/issues"
 
 [tool.setuptools.packages.find]
 where = ["src"]
