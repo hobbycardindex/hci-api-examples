@@ -117,7 +117,7 @@ HobbyCardIndex(
 - API reference: https://hobbycardindex.com/developers
 - OpenAPI spec: https://hobbycardindex.com/openapi.json
 - MCP server for AI assistants: https://hobbycardindex.com/api/v1/mcp (Streamable HTTP, same key as the `X-API-Key` header)
-- Examples: https://github.com/charmanroofing-pixel/hci-api-examples
+- Examples: https://github.com/hobbycardindex/hci-api-examples
 - Questions: sean@hobbycardindex.com
 
 MIT licence.
