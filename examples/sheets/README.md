@@ -25,4 +25,4 @@ function HCI_PRICE(cardId, grade) {
 
 - Keys are limited per second (1 on Enterprise, 10 to 50 on the commercial sizes). A sheet recalculates every cell at once, so a column of `HCI_PRICE` formulas will hit `RATE_LIMITED` on a 1-a-second key. For more than a handful of cards, use a menu function instead: loop the rows, call the API once a row with `Utilities.sleep(1100)` between calls, and write the values with `setValues`. Values written that way do not recalculate on every open.
 - Wherever the prices are shown, the Terms need a visible "Prices from Hobby Card Index" link to https://hobbycardindex.com (a cell with `=HYPERLINK("https://hobbycardindex.com", "Prices from Hobby Card Index")` does it).
-- Showing the data to customers or the public needs a Commercial plan; the Enterprise plan covers your own business's internal sheets. Plans and a free setup month by application: https://hobbycardindex.com/developers
+- Showing the data to customers or the public needs a Commercial plan; the app's Enterprise plan covers your own business's internal sheets. Plans from $99 a month, and a free 14-day setup by application: https://hobbycardindex.com/developers
