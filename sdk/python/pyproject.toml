@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "hobbycardindex"
 version = "0.1.0"
-description = "Client for the HobbyCardIndex Data API: raw and graded card prices, card ID from a photo, cert lookups, sold sales, price history and pop reports across a 16M+ card catalog."
+description = "Client for the HobbyCardIndex Data API: raw and graded card prices, card ID from a photo, cert lookups, sold sales, price history and pop reports across a 20M+ card catalog."
 readme = "README.md"
 requires-python = ">=3.9"
 license = { text = "MIT" }
