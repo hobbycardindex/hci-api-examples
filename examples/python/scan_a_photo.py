@@ -2,7 +2,7 @@
 
     HCI_API_KEY=hci_live_... python scan_a_photo.py ./card.jpg [category]
 
-Commercial plans only (Lite, Growth Lite, Growth, Platform, or the free setup month).
+Commercial plans only (Lite, Growth Lite, Growth, Platform, or the free 14-day setup).
 """
 
 import os
