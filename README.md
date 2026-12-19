@@ -2,7 +2,7 @@
 
 Examples, JavaScript and Python SDKs, and MCP setup for the HobbyCardIndex Data API.
 
-The HobbyCardIndex Data API returns raw and graded prices, based on real sold prices, for a 16M+ card catalog across 25+ categories: baseball, basketball, football, hockey, soccer, Pokemon, Magic: The Gathering, Yu-Gi-Oh, One Piece and more. It also identifies a card from a photo, looks up PSA, BGS, CGC and SGC certs, and returns sold sales, price history, pop reports and market movers.
+The HobbyCardIndex Data API returns raw and graded prices, based on real sold prices, for a 20M+ card catalog across 25+ categories: baseball, basketball, football, hockey, soccer, Pokémon, Magic: The Gathering, Yu-Gi-Oh, One Piece and more. That is 23M+ prices across every grade and 50M+ sold sales on file, with photo matching against more than 12.2 million card pictures. It also identifies a card from a photo, looks up PSA, BGS, CGC and SGC certs, and returns sold sales, price history, pop reports and market movers.
 
 Used by card apps and marketplaces, graders, dealers and shop software, and AI agents (through the MCP server).
 
@@ -119,11 +119,22 @@ Markdown badge (for a README or docs page):
 
 ## Plans
 
-For apps and websites whose users see the data: Lite $99, Growth Lite $249, Growth $499 and Platform $1,500 a month, billed monthly, cancel any time. A free setup month is available by application at https://hobbycardindex.com/developers.
+For apps and websites whose users see the data, billed monthly:
+
+| Plan | Price | Each month |
+|---|---|---|
+| Lite | $99 a month | 25,000 requests, 25,000 photo scans, 5,000 sold-sale lookups, 150 cert lookups |
+| Growth Lite | $249 a month | 125,000 requests, 125,000 photo scans, 25,000 sold-sale lookups, 750 cert lookups |
+| Growth | $499 a month | 500,000 requests, 500,000 photo scans, 100,000 sold-sale lookups, 3,000 cert lookups |
+| Platform | $1,500 to $5,000 a month, in $250 steps | At $1,500: 2,000,000 requests, 1,500,000 photo scans, 500,000 sold-sale lookups, 50,000 cert lookups and pop reports, daily price files included. Every number grows with the price. |
+
+Every plan includes price history. Pop reports and cert lookups are a $100 a month add-on on Lite, Growth Lite and Growth (32,000 of each). Above $5,000 a month, email sean@hobbycardindex.com.
+
+Building something new? Apply for a free 14-day setup at https://hobbycardindex.com/developers: 200 requests and 200 scans a day, card on file.
 
 Keeping your own copy of every price? Add the daily price files ($450 a month on Growth Lite or Growth): current prices for every card in a category as one download a day, instead of paging through search.
 
-Not sure which size fits? `GET https://hobbycardindex.com/api/v1/agent/plans?use_case=<id>` recommends one for `display_prices`, `copy_all_prices`, `photo_scans`, `sold_sales`, `certs_and_pop` or `own_use`, and an agent can buy it there with no account (`POST /api/v1/agent/checkout`; the buyer pays on Stripe's page). Your own business's internal use is covered by the Enterprise plan ($49.99 a month). Full terms: https://hobbycardindex.com/terms/ section 8.
+Not sure which size fits? `GET https://hobbycardindex.com/api/v1/agent/plans?use_case=<id>` recommends one for `display_prices`, `copy_all_prices`, `photo_scans`, `sold_sales`, `certs_and_pop` or `own_use`, and an agent can buy it there with no account (`POST /api/v1/agent/checkout`; the buyer pays on Stripe's page). Only pricing your own stock, with nobody else seeing the data? That is the app's Enterprise plan ($49.99 a month), not a data API plan. Full terms: https://hobbycardindex.com/terms/ section 8.
 
 ## MCP (AI assistants)
 
