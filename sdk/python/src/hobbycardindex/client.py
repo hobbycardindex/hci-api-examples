@@ -1,6 +1,6 @@
 """A small client for the HobbyCardIndex Data API. Standard library only (urllib).
 
-Docs: https://hobbycardindex.com/developers   Keys: same page (free setup month by application).
+Docs: https://hobbycardindex.com/developers   Keys: same page (free 14-day setup by application).
 """
 
 from __future__ import annotations
